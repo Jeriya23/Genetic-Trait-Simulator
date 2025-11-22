@@ -1,0 +1,5 @@
+{"trait": "Eye Color", "parent1": "Bb", "parent2": "bb", "results": {"Dominant Trait": 50.0, "Recessive Trait": 50.0}}
+{"trait": "Eye Color", "parent1": "BB", "parent2": "bb", "results": {"Dominant Trait": 100.0, "Recessive Trait": 0.0}}
+{"trait": "Eye Color", "parent1": "BB", "parent2": "Bb", "results": {"Dominant Trait": 100.0, "Recessive Trait": 0.0}}
+{"trait": "Eye Color", "parent1": "Bb", "parent2": "Bb", "results": {"Dominant Trait": 75.0, "Recessive Trait": 25.0}}
+{"trait": "Eye Color", "parent1": "BB", "parent2": "bb", "results": {"Dominant Trait": 100.0, "Recessive Trait": 0.0}}

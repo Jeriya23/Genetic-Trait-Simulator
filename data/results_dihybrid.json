@@ -1,0 +1,8 @@
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "BbHH", "parent2_genotype": "Bbhh", "phenotype_results": {"Brown / Black": 75.0, "Blue / Black": 25.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "Bbhh", "parent2_genotype": "bbHH", "phenotype_results": {"Brown / Black": 50.0, "Blue / Black": 50.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "bbHH", "parent2_genotype": "bbhh", "phenotype_results": {"Blue / Black": 100.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "BBhh", "parent2_genotype": "BBHh", "phenotype_results": {"Brown / Black": 50.0, "Brown / Blond": 50.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "Bbhh", "parent2_genotype": "BBHh", "phenotype_results": {"Brown / Black": 50.0, "Brown / Blond": 50.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "Bbhh", "parent2_genotype": "BBhh", "phenotype_results": {"Brown / Blond": 100.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "Bbhh", "parent2_genotype": "Bbhh", "phenotype_results": {"Brown / Blond": 75.0, "Blue / Blond": 25.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "parent1_genotype": "BbHh", "parent2_genotype": "BbHH", "phenotype_results": {"Brown / Black": 75.0, "Blue / Black": 25.0}}

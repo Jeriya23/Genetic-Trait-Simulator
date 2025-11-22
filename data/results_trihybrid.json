@@ -1,0 +1,2 @@
+{"trait1": "Eye Color", "trait2": "Hair Color", "trait3": "Skin Color", "parent1_genotype": "bbHHSS", "parent2_genotype": "bbHHSS", "phenotype_results": {"Blue / Black / Dark": 100.0}}
+{"trait1": "Eye Color", "trait2": "Hair Color", "trait3": "Skin Color", "parent1_genotype": "bbhhSS", "parent2_genotype": "BbHHSs", "phenotype_results": {"Brown / Black / Dark": 50.0, "Blue / Black / Dark": 50.0}}
